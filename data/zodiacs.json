@@ -1,0 +1,230 @@
+[
+  {
+    "id": "aries",
+    "name_th": "เมษ",
+    "name_en": "Aries",
+    "symbol": "♈",
+    "dates": {
+      "start_month": 4,
+      "start_day": 13,
+      "end_month": 5,
+      "end_day": 14,
+      "label": "13 เมษายน – 14 พฤษภาคม"
+    },
+    "image_url": "/static/zodiac/aries.svg",
+    "traits": [
+      "brave",
+      "leader",
+      "radiant"
+    ]
+  },
+  {
+    "id": "taurus",
+    "name_th": "พฤษภ",
+    "name_en": "Taurus",
+    "symbol": "♉",
+    "dates": {
+      "start_month": 5,
+      "start_day": 15,
+      "end_month": 6,
+      "end_day": 14,
+      "label": "15 พฤษภาคม – 14 มิถุนายน"
+    },
+    "image_url": "/static/zodiac/taurus.svg",
+    "traits": [
+      "stable",
+      "endure",
+      "warm"
+    ]
+  },
+  {
+    "id": "gemini",
+    "name_th": "เมถุน",
+    "name_en": "Gemini",
+    "symbol": "♊",
+    "dates": {
+      "start_month": 6,
+      "start_day": 15,
+      "end_month": 7,
+      "end_day": 14,
+      "label": "15 มิถุนายน – 14 กรกฎาคม"
+    },
+    "image_url": "/static/zodiac/gemini.svg",
+    "traits": [
+      "comm",
+      "wise",
+      "free"
+    ]
+  },
+  {
+    "id": "cancer",
+    "name_th": "กรกฎ",
+    "name_en": "Cancer",
+    "symbol": "♋",
+    "dates": {
+      "start_month": 7,
+      "start_day": 15,
+      "end_month": 8,
+      "end_day": 15,
+      "label": "15 กรกฎาคม – 15 สิงหาคม"
+    },
+    "image_url": "/static/zodiac/cancer.svg",
+    "traits": [
+      "warm",
+      "kind",
+      "calm"
+    ]
+  },
+  {
+    "id": "leo",
+    "name_th": "สิงห์",
+    "name_en": "Leo",
+    "symbol": "♌",
+    "dates": {
+      "start_month": 8,
+      "start_day": 16,
+      "end_month": 9,
+      "end_day": 16,
+      "label": "16 สิงหาคม – 16 กันยายน"
+    },
+    "image_url": "/static/zodiac/leo.svg",
+    "traits": [
+      "leader",
+      "radiant",
+      "brave"
+    ]
+  },
+  {
+    "id": "virgo",
+    "name_th": "กันย์",
+    "name_en": "Virgo",
+    "symbol": "♍",
+    "dates": {
+      "start_month": 9,
+      "start_day": 17,
+      "end_month": 10,
+      "end_day": 16,
+      "label": "17 กันยายน – 16 ตุลาคม"
+    },
+    "image_url": "/static/zodiac/virgo.svg",
+    "traits": [
+      "wise",
+      "stable",
+      "endure"
+    ]
+  },
+  {
+    "id": "libra",
+    "name_th": "ตุลย์",
+    "name_en": "Libra",
+    "symbol": "♎",
+    "dates": {
+      "start_month": 10,
+      "start_day": 17,
+      "end_month": 11,
+      "end_day": 15,
+      "label": "17 ตุลาคม – 15 พฤศจิกายน"
+    },
+    "image_url": "/static/zodiac/libra.svg",
+    "traits": [
+      "gentle",
+      "warm",
+      "creative"
+    ]
+  },
+  {
+    "id": "scorpio",
+    "name_th": "พิจิก",
+    "name_en": "Scorpio",
+    "symbol": "♏",
+    "dates": {
+      "start_month": 11,
+      "start_day": 16,
+      "end_month": 12,
+      "end_day": 15,
+      "label": "16 พฤศจิกายน – 15 ธันวาคม"
+    },
+    "image_url": "/static/zodiac/scorpio.svg",
+    "traits": [
+      "stable",
+      "brave",
+      "calm"
+    ]
+  },
+  {
+    "id": "sagittarius",
+    "name_th": "ธนู",
+    "name_en": "Sagittarius",
+    "symbol": "♐",
+    "dates": {
+      "start_month": 12,
+      "start_day": 16,
+      "end_month": 1,
+      "end_day": 14,
+      "label": "16 ธันวาคม – 14 มกราคม"
+    },
+    "image_url": "/static/zodiac/sagittarius.svg",
+    "traits": [
+      "free",
+      "radiant",
+      "brave"
+    ]
+  },
+  {
+    "id": "capricorn",
+    "name_th": "มังกร",
+    "name_en": "Capricorn",
+    "symbol": "♑",
+    "dates": {
+      "start_month": 1,
+      "start_day": 15,
+      "end_month": 2,
+      "end_day": 12,
+      "label": "15 มกราคม – 12 กุมภาพันธ์"
+    },
+    "image_url": "/static/zodiac/capricorn.svg",
+    "traits": [
+      "stable",
+      "endure",
+      "leader"
+    ]
+  },
+  {
+    "id": "aquarius",
+    "name_th": "กุมภ์",
+    "name_en": "Aquarius",
+    "symbol": "♒",
+    "dates": {
+      "start_month": 2,
+      "start_day": 13,
+      "end_month": 3,
+      "end_day": 14,
+      "label": "13 กุมภาพันธ์ – 14 มีนาคม"
+    },
+    "image_url": "/static/zodiac/aquarius.svg",
+    "traits": [
+      "free",
+      "creative",
+      "wise"
+    ]
+  },
+  {
+    "id": "pisces",
+    "name_th": "มีน",
+    "name_en": "Pisces",
+    "symbol": "♓",
+    "dates": {
+      "start_month": 3,
+      "start_day": 15,
+      "end_month": 4,
+      "end_day": 12,
+      "label": "15 มีนาคม – 12 เมษายน"
+    },
+    "image_url": "/static/zodiac/pisces.svg",
+    "traits": [
+      "creative",
+      "gentle",
+      "kind"
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+# Core runtime for the FastAPI website
+fastapi==0.168.0
+uvicorn==0.56.0
+pydantic==2.14.4
+httpx==0.29.0
+
+# Optional: install sentence-transformers separately if you want the
+# transformer embedding provider instead of the built-in hash fallback.
+# sentence-transformers>=3.0,<6

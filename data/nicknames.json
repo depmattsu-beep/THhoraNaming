@@ -1,0 +1,7316 @@
+[
+  {
+    "name": "กวี",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ผู้แต่งคำประพันธ์ นักกวี",
+    "traits": [
+      "wise",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "กอล์ฟ",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "กีฬากอล์ฟ (อังกฤษ: Golf)",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "กิจ",
+    "roman": null,
+    "gender": "male",
+    "meaning": "การงานที่ควรทำ",
+    "traits": [
+      "stable",
+      "endure"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "กิม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ทองคำ (จีน)",
+    "traits": [
+      "stable",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "กึกก้อง",
+    "roman": null,
+    "gender": "male",
+    "meaning": "มีชื่อเสียง เป็นที่รู้จัก",
+    "traits": [
+      "comm",
+      "wise"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "กุล",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ตระกูล สกุล",
+    "traits": [
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "กุศล",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สิ่งที่ดี สิ่งที่ชอบ",
+    "traits": [
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ก้อง",
+    "roman": null,
+    "gender": "male",
+    "meaning": "เสียงดังไปไกล",
+    "traits": [
+      "comm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ก้าว",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ก้าวเดิน ก้าวไปข้างหน้า",
+    "traits": [
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ขาว",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ผ่องใส จะแจ้ง",
+    "traits": [
+      "radiant",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ขิม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "เครื่องดนตรีสายของจีน",
+    "traits": [
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ขุน",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ผู้เป็นใหญ่ หัวหน้า",
+    "traits": [
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ขุนพล",
+    "roman": null,
+    "gender": "male",
+    "meaning": "หัวหน้าทหาร ผู้นำ",
+    "traits": [
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ขุนเขา",
+    "roman": null,
+    "gender": "male",
+    "meaning": "เทือกเขา แนวเขา",
+    "traits": [
+      "stable",
+      "endure"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ข้าว",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "อาหารหลัก พืชที่เลี้ยงชีวิต",
+    "traits": [
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คณิต",
+    "roman": null,
+    "gender": "male",
+    "meaning": "การนับ การคำนวณ",
+    "traits": [
+      "wise"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คณิน",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ครู อาจารย์",
+    "traits": [
+      "wise"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คนดี",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ผู้มีคุณความดี มีคุณธรรม",
+    "traits": [
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คนโปรด",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ผู้เป็นที่รัก ที่โปรดปราน",
+    "traits": [
+      "kind",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คม",
+    "roman": null,
+    "gender": "male",
+    "meaning": "เฉียบแหลม ชัดเจน",
+    "traits": [
+      "wise",
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คราม",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สีน้ำเงินเข้ม สีฟ้าเข้ม",
+    "traits": [
+      "free",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ครีม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ครีมนม สิ่งที่ข้นนุ่ม (อังกฤษ: Cream)",
+    "traits": [
+      "warm",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ควีน",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ราชินี (อังกฤษ: Queen)",
+    "traits": [
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คะนึง",
+    "roman": null,
+    "gender": "female",
+    "meaning": "คิดถึง ระลึกถึง",
+    "traits": [
+      "wise",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คับฟ้า",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ยิ่งใหญ่ ใหญ่คับฟ้า",
+    "traits": [
+      "leader",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คัพเค้ก",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ขนมหวานน่ารัก ใช้เรียกคนรัก",
+    "traits": [
+      "gentle",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คาซึกิ",
+    "roman": null,
+    "gender": "male",
+    "meaning": "อนาคตที่สดใส (ญี่ปุ่น)",
+    "traits": [
+      "creative",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คานะ",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ทอง (ญี่ปุ่น)",
+    "traits": [
+      "stable",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คาร่า",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ที่รัก (อังกฤษ: Cara)",
+    "traits": [
+      "kind",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คาเซะ",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ลม (ญี่ปุ่น)",
+    "traits": [
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คาเนะ",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ทอง (ญี่ปุ่น)",
+    "traits": [
+      "stable",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คาโอรุ",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "กลิ่นหอม (ญี่ปุ่น)",
+    "traits": [
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คิคุ",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ดอกเบญจมาศ (ญี่ปุ่น)",
+    "traits": [
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คิง",
+    "roman": null,
+    "gender": "male",
+    "meaning": "พระราชา (อังกฤษ: King)",
+    "traits": [
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คิด",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ความคิด",
+    "traits": [
+      "wise",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คิน",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ญาติพี่น้อง (อังกฤษ: Kin)",
+    "traits": [
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คินุ",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ผ้าไหม (ญี่ปุ่น)",
+    "traits": [
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คิวท์",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ฉลาด น่ารัก มีเสน่ห์ (อังกฤษ: Cute)",
+    "traits": [
+      "gentle",
+      "wise"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คิวปิด",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "เทพเจ้าแห่งความรัก (อังกฤษ: Cupid)",
+    "traits": [
+      "leader",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คิโดะ",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ความสว่าง (ญี่ปุ่น)",
+    "traits": [
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "คิโบ",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ความหวัง ความต้องการ (ญี่ปุ่น)",
+    "traits": [
+      "warm",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ค้ำคูณ",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "เพิ่มพูน เจริญงอกงาม",
+    "traits": [
+      "radiant",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "งาม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "งดงาม ชวนยินดี ชวนพึงใจ",
+    "traits": [
+      "warm",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฉลาด",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "เฉียบแหลม ไหวพริบดี",
+    "traits": [
+      "wise",
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฉัตร",
+    "roman": null,
+    "gender": "male",
+    "meaning": "เครื่องสูงคล้ายร่มเป็นชั้น ๆ",
+    "traits": [
+      "calm",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชญา",
+    "roman": null,
+    "gender": "female",
+    "meaning": "รู้ เข้าใจ",
+    "traits": [
+      "wise"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชนะ",
+    "roman": null,
+    "gender": "male",
+    "meaning": "มีชัย",
+    "traits": [
+      "brave",
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชนา",
+    "roman": null,
+    "gender": "female",
+    "meaning": "นิ่มนวล สง่า",
+    "traits": [
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชบา",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ไม้ดอกสีสดใส",
+    "traits": [
+      "creative",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชม",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สรรเสริญ ยกย่อง",
+    "traits": [
+      "warm",
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชมนาด",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ไม้ดอกหอม",
+    "traits": [
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชมพริ้ง",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สวยมาก",
+    "traits": [
+      "creative",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชมพลอย",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ชื่นชมพลอย พลอยสวย",
+    "traits": [
+      "warm",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชมพู",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สีชมพู",
+    "traits": [
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชมพู่",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ผลไม้ฉ่ำน้ำรสหวาน",
+    "traits": [
+      "gentle",
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชมเพชร",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ชื่นชมเพชร เพชรสวย",
+    "traits": [
+      "radiant",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชล",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "น้ำ",
+    "traits": [
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชวน",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "จูงใจ ดึงดูดใจ",
+    "traits": [
+      "comm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชวัญ",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ส่องแสง รุ่งเรือง",
+    "traits": [
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชัด",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "กระจ่าง แจ่มแจ้ง",
+    "traits": [
+      "wise"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชัย",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ความชนะ",
+    "traits": [
+      "leader",
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชัวร์",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "แน่นอน จริงแท้ (อังกฤษ: Sure)",
+    "traits": [
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชาญ",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ชำนาญ",
+    "traits": [
+      "wise"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชาร์ป",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "เฉียบคม แหลมคม (อังกฤษ: Sharp)",
+    "traits": [
+      "wise",
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชาลี",
+    "roman": null,
+    "gender": "male",
+    "meaning": "สมชายชาตรี (อังกฤษ: Charlie)",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชิต",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ชนะแล้ว",
+    "traits": [
+      "leader",
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชิตา",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ผู้ชนะ",
+    "traits": [
+      "leader",
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชิน",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ผู้ชนะ คุ้นเคย",
+    "traits": [
+      "leader",
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชินะ",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ผู้ชนะ",
+    "traits": [
+      "leader",
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชิว",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สบาย ๆ ง่าย ๆ",
+    "traits": [
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชีวา",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ชีวิต",
+    "traits": [
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชื่นชม",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ชื่นชมยินดี",
+    "traits": [
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชื่นบาน",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "เบิกบาน",
+    "traits": [
+      "calm",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชื่นใจ",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ปลื้มใจ สดชื่น",
+    "traits": [
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ชูก้า",
+    "roman": null,
+    "gender": "female",
+    "meaning": "น้ำตาล ความหวาน (อังกฤษ: Sugar)",
+    "traits": [
+      "gentle",
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ช่อ",
+    "roman": null,
+    "gender": "female",
+    "meaning": "กลุ่ม พวง",
+    "traits": [
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ณดา",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ความรู้ยิ่ง",
+    "traits": [
+      "wise",
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ณธีร์",
+    "roman": null,
+    "gender": "male",
+    "meaning": "สายน้ำ แม่น้ำ",
+    "traits": [
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ณภัทร",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ผู้ที่ได้พบแต่สิ่งดี ๆ",
+    "traits": [
+      "kind",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ณมน",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "อยู่ในหัวใจ",
+    "traits": [
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ณัช",
+    "roman": null,
+    "gender": "male",
+    "meaning": "เกิดมาเพื่อความรู้ ผู้ให้ความรู้",
+    "traits": [
+      "wise",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ณัชชา",
+    "roman": null,
+    "gender": "female",
+    "meaning": "เกิดเพื่อความรู้",
+    "traits": [
+      "wise"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ณัฐ",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "นักปราชญ์ ผู้รู้",
+    "traits": [
+      "wise",
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ณัท",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ผู้ให้ความรู้",
+    "traits": [
+      "wise",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ณิชา",
+    "roman": null,
+    "gender": "female",
+    "meaning": "บริสุทธิ์และดี",
+    "traits": [
+      "calm",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดนัย",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ลูกชาย",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดรากอน",
+    "roman": null,
+    "gender": "male",
+    "meaning": "มังกร (อังกฤษ: Dragon)",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดรีม",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ความฝัน (อังกฤษ: Dream)",
+    "traits": [
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดรุณ",
+    "roman": null,
+    "gender": "male",
+    "meaning": "หนุ่ม อ่อน วัยรุ่น",
+    "traits": [
+      "warm",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดวงดี",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "โชคดี",
+    "traits": [
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดวงเดือน",
+    "roman": null,
+    "gender": "female",
+    "meaning": "พระจันทร์",
+    "traits": [
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดวงแก้ว",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ชื่อดาวฤกษ์สวาติ",
+    "traits": [
+      "free",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดวงใจ",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "คำเรียกคนรักหรือลูกที่รัก",
+    "traits": [
+      "kind",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดอกรัก",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ไม้ดอกนิยมร้อยพวงมาลัย",
+    "traits": [
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดอกแก้ว",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ไม้พุ่มดอกขาวหอม เป็นมงคลแก่บ้าน",
+    "traits": [
+      "radiant",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดอกไม้",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ดอกไม้",
+    "traits": [
+      "creative",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดั่งรัก",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สมรัก",
+    "traits": [
+      "kind",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดั่งใจ",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สมใจ",
+    "traits": [
+      "warm",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดารัตน์",
+    "roman": null,
+    "gender": "female",
+    "meaning": "หญิงผู้มีภูมิความรู้",
+    "traits": [
+      "wise",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดารา",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ดาว ดวงดาว",
+    "traits": [
+      "free",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดาร์ลิ่ง",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ที่รัก (อังกฤษ: Darling)",
+    "traits": [
+      "kind",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดาว",
+    "roman": null,
+    "gender": "female",
+    "meaning": "แสงระยิบระยับบนท้องฟ้า",
+    "traits": [
+      "free",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดาวน้อย",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ดาวดวงเล็ก ๆ",
+    "traits": [
+      "free",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดาวพราว",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สวยงามเหมือนดาวบนท้องฟ้า",
+    "traits": [
+      "free",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดาวรุ่ง",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ดาวศุกร์ที่เห็นยามเช้ามืด",
+    "traits": [
+      "free",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดาวเด่น",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ผู้โดดเด่นกว่าคนอื่น",
+    "traits": [
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดาวเรือง",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ไม้ดอกสีเหลืองเป็นกระจุก",
+    "traits": [
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดิน",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "พื้นโลก",
+    "traits": [
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดิว",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "น้ำค้าง ความสดชื่น (อังกฤษ: Dew)",
+    "traits": [
+      "calm",
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดีว่า",
+    "roman": null,
+    "gender": "female",
+    "meaning": "นักร้องหญิงที่มีชื่อเสียง (อังกฤษ: Diva)",
+    "traits": [
+      "comm",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดีใจ",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ยินดี เบิกบาน",
+    "traits": [
+      "warm",
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดีไซน์",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ออกแบบ (อังกฤษ: Design)",
+    "traits": [
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ดุจดาว",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สวยงามเหมือนดวงดาว",
+    "traits": [
+      "radiant",
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ตรี",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สาม",
+    "traits": [],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "not_specified"
+  },
+  {
+    "name": "ต้น",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ลำต้น จุดเริ่มต้น",
+    "traits": [
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ต้นกล้า",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ต้นอ่อนก่อนนำไปปลูก",
+    "traits": [
+      "warm",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ต้นข้าว",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ต้นข้าวเขียวขจี มองสบายตา",
+    "traits": [
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ต้นธาร",
+    "roman": null,
+    "gender": "male",
+    "meaning": "จุดกำเนิดของสายน้ำ",
+    "traits": [
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ต้นน้ำ",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "แหล่งกำเนิดน้ำ",
+    "traits": [
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ต้นปัญญ์",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ต้นแห่งปัญญา",
+    "traits": [
+      "wise"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ต้นปุญญ์",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ต้นแห่งบุญบารมี",
+    "traits": [
+      "radiant",
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ต้นเก้า",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ต้นกำเนิดแห่งความก้าวหน้า",
+    "traits": [
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ต้นโอ๊ค",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ไม้ยืนต้นที่อายุยืนยาว",
+    "traits": [
+      "stable",
+      "endure"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เกริก",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ดังกึกก้อง เลื่องลือ",
+    "traits": [
+      "comm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เกรียง",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ใหญ่ ยิ่ง เข้มแข็ง",
+    "traits": [
+      "brave",
+      "endure"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เกลอ",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "เพื่อนสนิท",
+    "traits": [
+      "comm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เกื้อ",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ช่วยเหลือ เอื้อเฟื้อ",
+    "traits": [
+      "kind",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เก่ง",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "มีความสามารถ รอบรู้",
+    "traits": [
+      "wise",
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เขม",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ความสบายใจ ความสุข",
+    "traits": [
+      "calm",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เข้ม",
+    "roman": null,
+    "gender": "male",
+    "meaning": "กล้า แรง เข้มแข็ง",
+    "traits": [
+      "brave",
+      "endure"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เงิน",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "โลหะสีขาว สิ่งที่ใช้แลกเปลี่ยนมูลค่า",
+    "traits": [
+      "radiant",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เฉลิม",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ยกย่อง",
+    "traits": [
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เฉลียว",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "มีไหวพริบ",
+    "traits": [
+      "wise"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เฉียบขาด",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ตัดสินใจชัดเจน เด็ดขาด",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เชอรี่",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ผลไม้เมืองหนาวผลเล็กสีแดงเข้ม (อังกฤษ: Cherry)",
+    "traits": [
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เชาวน์",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ปัญญาหรือความคิดฉับไว",
+    "traits": [
+      "wise",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เชาว์",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ฉับไว",
+    "traits": [
+      "wise"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เชียร์",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ให้กำลังใจ สนับสนุน (อังกฤษ: Cheer)",
+    "traits": [
+      "brave",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แกร่ง",
+    "roman": null,
+    "gender": "male",
+    "meaning": "อดทน ไม่ท้อถอย",
+    "traits": [
+      "endure"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แก้วใส",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ใสสะอาด บริสุทธิ์",
+    "traits": [
+      "kind",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แข",
+    "roman": null,
+    "gender": "female",
+    "meaning": "พระจันทร์",
+    "traits": [
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แฉล้ม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สวย งดงาม แช่มช้อย",
+    "traits": [
+      "creative",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แชมป์",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ผู้ชนะเลิศ (อังกฤษ: Champ)",
+    "traits": [
+      "leader",
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แชร์",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "แบ่งปัน (อังกฤษ: Share)",
+    "traits": [
+      "comm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แช่มชื่น",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "แจ่มใส เบิกบาน",
+    "traits": [
+      "calm",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "โกรว์",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "เจริญขึ้น เติบโต (อังกฤษ: Grow)",
+    "traits": [
+      "radiant",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "โก้",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ดูหรูหรา มีสไตล์",
+    "traits": [
+      "radiant",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "โฉม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "รูปร่าง ทรวดทรง",
+    "traits": [
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "โชค",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สิ่งที่นำผลดีมาโดยคาดไม่ถึง",
+    "traits": [
+      "radiant",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "โชคดี",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สิ่งที่นำผลดีมาให้",
+    "traits": [
+      "kind",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "โชติ",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ความรุ่งเรือง ความสว่าง",
+    "traits": [
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ไฉไล",
+    "roman": null,
+    "gender": "female",
+    "meaning": "งดงาม",
+    "traits": [
+      "creative",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ไชน์",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ส่องแสง ส่งประกาย (อังกฤษ: Shine)",
+    "traits": [
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "attached_thai_nicknames",
+    "source_url": null,
+    "gender_source": "inferred",
+    "trait_source": "derived"
+  },
+  {
+    "name": "จอม",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ผู้เป็นใหญ่ ผู้นำ",
+    "traits": [
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "จ๊าบ",
+    "roman": null,
+    "gender": "male",
+    "meaning": "โดดเด่นสะดุดตา",
+    "traits": [
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แจ็ค",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ผู้กล้า บุกเบิก",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "จี๊ด",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "เก่งเฉียบคม คล่องแคล่ว",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เจ",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "กล้าตัดสินใจ ตรงไปตรงมา",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "โจ้",
+    "roman": null,
+    "gender": "male",
+    "meaning": "มีพลัง เป็นผู้นำ",
+    "traits": [
+      "leader",
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "โจ",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ร่าเริง เข้ากับคนง่าย",
+    "traits": [
+      "calm",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เจมส์",
+    "roman": null,
+    "gender": "male",
+    "meaning": "มุ่งมั่น มีเสน่ห์",
+    "traits": [
+      "gentle",
+      "endure"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "จิน",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "จินตนาการสร้างสรรค์",
+    "traits": [
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "จิ๊บ",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ตัวเล็กน่ารัก สดใส",
+    "traits": [
+      "gentle",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "จุ๋ม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนหวานน่าเอ็นดู",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "จ๋า",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนโยน เป็นกันเอง",
+    "traits": [
+      "warm",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "จอย",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ร่าเริง มีความสุข",
+    "traits": [
+      "warm",
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "จูน",
+    "roman": null,
+    "gender": "female",
+    "meaning": "กลมกลืน ปรับตัวเก่ง",
+    "traits": [
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "จี",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "คล่องแคล่ว มีชีวิตชีวา",
+    "traits": [
+      "brave",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แจน",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนโยน น่ารัก",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "จุ๊บ",
+    "roman": null,
+    "gender": "female",
+    "meaning": "น่ารัก อบอุ่น",
+    "traits": [
+      "warm",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ซัน",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ดวงอาทิตย์ สดใสมีพลัง",
+    "traits": [
+      "radiant",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ซันนี่",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สว่างไสว มองโลกในแง่ดี",
+    "traits": [
+      "radiant",
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ซูม",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "โฟกัสแม่นยำ รวดเร็ว",
+    "traits": [
+      "warm",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แซ่บ",
+    "roman": null,
+    "gender": "female",
+    "meaning": "มีสีสัน โดดเด่น",
+    "traits": [
+      "leader",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เซน",
+    "roman": null,
+    "gender": "male",
+    "meaning": "มีสมาธิ สุขุม",
+    "traits": [
+      "calm",
+      "wise"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เซฟ",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ปลอดภัย ดูแลปกป้อง",
+    "traits": [
+      "stable",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "โซ่",
+    "roman": null,
+    "gender": "male",
+    "meaning": "เชื่อมโยง เข้มแข็ง",
+    "traits": [
+      "brave",
+      "endure"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ซี",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "อิสระ เปิดกว้าง",
+    "traits": [
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฌอน",
+    "roman": null,
+    "gender": "male",
+    "meaning": "กล้าหาญ มีความมั่นใจ",
+    "traits": [
+      "brave",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เฌอ",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ต้นไม้ใหญ่ มั่นคงร่มเย็น",
+    "traits": [
+      "calm",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "หญิง",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สง่างาม มีความมั่นใจ",
+    "traits": [
+      "gentle",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ญา",
+    "roman": null,
+    "gender": "female",
+    "meaning": "มีเสน่ห์ น่าค้นหา",
+    "traits": [
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ถุง",
+    "roman": null,
+    "gender": "female",
+    "meaning": "เก็บออม มั่งคั่ง",
+    "traits": [
+      "stable",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ถั่ว",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "เติบโต อุดมสมบูรณ์",
+    "traits": [
+      "radiant",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ทอง",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "มีค่า มั่งคั่งร่ำรวย",
+    "traits": [
+      "stable",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ท็อป",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ยอดเยี่ยม เป็นหนึ่ง",
+    "traits": [
+      "radiant",
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ทิพย์",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ดีงาม เลิศล้ำ",
+    "traits": [
+      "radiant",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ไท",
+    "roman": null,
+    "gender": "male",
+    "meaning": "อิสระ หนักแน่น",
+    "traits": [
+      "stable",
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ไทเกอร์",
+    "roman": null,
+    "gender": "male",
+    "meaning": "แข็งแกร่ง กล้าหาญ",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ทีม",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ร่วมแรงร่วมใจ สามัคคี",
+    "traits": [
+      "comm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แทน",
+    "roman": null,
+    "gender": "male",
+    "meaning": "พึ่งพาได้ หนักแน่น",
+    "traits": [
+      "stable",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แทค",
+    "roman": null,
+    "gender": "male",
+    "meaning": "คล่องแคล่ว จริงจัง",
+    "traits": [
+      "stable",
+      "endure"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ไทม์",
+    "roman": null,
+    "gender": "male",
+    "meaning": "มีวินัย ตรงเวลา",
+    "traits": [
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ทะเล",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "กว้างใหญ่ อ่อนโยน",
+    "traits": [
+      "warm",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ทับทิม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อัญมณีล้ำค่า งดงาม",
+    "traits": [
+      "radiant",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ทิว",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ร่มรื่น สบายใจ",
+    "traits": [
+      "calm",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เทียน",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "แสงสว่าง อบอุ่น",
+    "traits": [
+      "radiant",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ธันวา",
+    "roman": null,
+    "gender": "male",
+    "meaning": "สุขุม หนักแน่น",
+    "traits": [
+      "stable",
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ธีร์",
+    "roman": null,
+    "gender": "male",
+    "meaning": "มีปัญญา รอบคอบ",
+    "traits": [
+      "wise",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ธาม",
+    "roman": null,
+    "gender": "male",
+    "meaning": "น่าเชื่อถือ มั่นคง",
+    "traits": [
+      "stable",
+      "endure"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ธาร",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สายน้ำไหลเย็น ลุ่มลึก",
+    "traits": [
+      "free",
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เธียร",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ฉลาดหลักแหลม",
+    "traits": [
+      "wise",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ธัช",
+    "roman": null,
+    "gender": "male",
+    "meaning": "โดดเด่น เป็นหลักชัย",
+    "traits": [
+      "leader",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "นัท",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "หนักแน่น จริงใจ",
+    "traits": [
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "นนท์",
+    "roman": null,
+    "gender": "male",
+    "meaning": "น่ายินดี มั่นคง",
+    "traits": [
+      "stable",
+      "endure"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "นุช",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนหวาน น่ารัก",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "นิด",
+    "roman": null,
+    "gender": "female",
+    "meaning": "กะทัดรัด คล่องตัว",
+    "traits": [
+      "brave",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "น้ำ",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ชุ่มฉ่ำ เย็นใจ",
+    "traits": [
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "นิล",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "อัญมณีสีดำ ล้ำค่า",
+    "traits": [
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "นิว",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สิ่งใหม่ ก้าวหน้า",
+    "traits": [
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แนน",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ร่าเริง จริงใจ",
+    "traits": [
+      "calm",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "โน้ต",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "จดจำแม่นยำ มีจังหวะ",
+    "traits": [
+      "wise"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "นก",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อิสระ รักครอบครัว",
+    "traits": [
+      "stable",
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "บอส",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ผู้นำ มีบารมี",
+    "traits": [
+      "leader",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "บิ๊ก",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ยิ่งใหญ่ ใจกว้าง",
+    "traits": [
+      "leader",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "บีม",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "แสงสว่าง โดดเด่น",
+    "traits": [
+      "radiant",
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "บูม",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "รุ่งเรือง คึกคัก",
+    "traits": [
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แบม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สดใส มีเสน่ห์",
+    "traits": [
+      "gentle",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "บี",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ขยัน คล่องแคล่ว",
+    "traits": [
+      "endure"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "บิว",
+    "roman": null,
+    "gender": "female",
+    "meaning": "งดงาม สดใส",
+    "traits": [
+      "creative",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "บุ๊ค",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "รักการเรียนรู้ รอบรู้",
+    "traits": [
+      "wise",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เบน",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ตรงไปตรงมา มีเป้าหมาย",
+    "traits": [
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "บอย",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ร่าเริง รักอิสระ",
+    "traits": [
+      "warm",
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "บาส",
+    "roman": null,
+    "gender": "male",
+    "meaning": "คล่องแคล่ว กระฉับกระเฉง",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แบงค์",
+    "roman": null,
+    "gender": "male",
+    "meaning": "มั่งคั่ง คล่องตัว",
+    "traits": [
+      "stable",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เบียร์",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สนุกสนาน เข้าสังคมเก่ง",
+    "traits": [
+      "comm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "บีท",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "มีจังหวะ ทันสมัย",
+    "traits": [
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "บลู",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สีฟ้า ปลอดโปร่ง",
+    "traits": [
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "บัดดี้",
+    "roman": null,
+    "gender": "male",
+    "meaning": "เพื่อนคู่ใจ มิตรภาพดี",
+    "traits": [
+      "comm",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ไบร์ท",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สดใส เฉลียวฉลาด",
+    "traits": [
+      "wise",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "บอมบ์",
+    "roman": null,
+    "gender": "male",
+    "meaning": "มีพลัง น่าเกรงขาม",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แบล็ค",
+    "roman": null,
+    "gender": "male",
+    "meaning": "สุขุม น่าค้นหา",
+    "traits": [
+      "calm",
+      "wise"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "บอล",
+    "roman": null,
+    "gender": "male",
+    "meaning": "กลมเกลียว คล่องตัว",
+    "traits": [
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "บิล",
+    "roman": null,
+    "gender": "male",
+    "meaning": "แน่วแน่ ชัดเจน",
+    "traits": [
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "บัว",
+    "roman": null,
+    "gender": "female",
+    "meaning": "บริสุทธิ์ อ่อนโยน",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "บุ๋ม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "น่ารัก น่าเอ็นดู",
+    "traits": [
+      "gentle",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เบบี้",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนโยน น่าทะนุถนอม",
+    "traits": [
+      "warm",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เบลล์",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สดใส ไพเราะ",
+    "traits": [
+      "creative",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "บ๊วย",
+    "roman": null,
+    "gender": "female",
+    "meaning": "มีเอกลักษณ์ สดชื่น",
+    "traits": [
+      "calm",
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "โบว์",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนหวาน ประณีต",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปิ่น",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สง่างาม โดดเด่น",
+    "traits": [
+      "gentle",
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปั้น",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สร้างสรรค์ มุ่งมั่น",
+    "traits": [
+      "creative",
+      "endure"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปอนด์",
+    "roman": null,
+    "gender": "male",
+    "meaning": "มั่นคง มีคุณค่า",
+    "traits": [
+      "stable",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ป๊อป",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "เป็นที่นิยม สดใส",
+    "traits": [
+      "creative",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปาล์ม",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "เติบโต สง่างาม",
+    "traits": [
+      "gentle",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปุ๊ก",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ร่าเริง มีชีวิตชีวา",
+    "traits": [
+      "calm",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปู",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "เข้มแข็ง ปกป้องเก่ง",
+    "traits": [
+      "brave",
+      "endure"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปริม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนหวาน มีเสน่ห์",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปัน",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "แบ่งปัน ใจกว้าง",
+    "traits": [
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปอย",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนโยน รักอิสระ",
+    "traits": [
+      "warm",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปัณณ์",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "มีความรู้ ใฝ่ศึกษา",
+    "traits": [
+      "wise"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เป้",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "รักการเดินทาง ลุยเก่ง",
+    "traits": [
+      "free",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ไปป์",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ตรงไปตรงมา คล่องตัว",
+    "traits": [
+      "brave",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปลั๊ก",
+    "roman": null,
+    "gender": "male",
+    "meaning": "เชื่อมต่อเก่ง มีพลัง",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปิ๊ง",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ไอเดียบรรเจิด สดใส",
+    "traits": [
+      "creative",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปั๊ม",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ขยัน เติมพลัง",
+    "traits": [
+      "brave",
+      "endure"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "โปร",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "เชี่ยวชาญ ทันสมัย",
+    "traits": [
+      "wise"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปิง",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "คล่องแคล่ว ว่องไว",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปูน",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "หนักแน่น มั่นคง",
+    "traits": [
+      "stable",
+      "endure"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปาน",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สมดุล พอดี",
+    "traits": [
+      "kind",
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปืน",
+    "roman": null,
+    "gender": "male",
+    "meaning": "เด็ดเดี่ยว แม่นยำ",
+    "traits": [
+      "warm",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปาง",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สงบ ลุ่มลึก",
+    "traits": [
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปอง",
+    "roman": null,
+    "gender": "male",
+    "meaning": "มุ่งมั่น ตั้งใจจริง",
+    "traits": [
+      "endure",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เปา",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "อุดมสมบูรณ์ อบอุ่น",
+    "traits": [
+      "radiant",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แป้ง",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ละมุน น่ารัก",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปุย",
+    "roman": null,
+    "gender": "female",
+    "meaning": "นุ่มนวล อ่อนโยน",
+    "traits": [
+      "warm",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปุ้ม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อบอุ่น น่าเอ็นดู",
+    "traits": [
+      "kind",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปลื้ม",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ยินดี มีความสุข",
+    "traits": [
+      "warm",
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปราง",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนหวาน งดงาม",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปุ๋ย",
+    "roman": null,
+    "gender": "female",
+    "meaning": "เกื้อหนุน เติบโต",
+    "traits": [
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปาย",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สงบ ร่มเย็น",
+    "traits": [
+      "calm",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ปลา",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อิสระ คล่องแคล่ว",
+    "traits": [
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ผึ้ง",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ขยันหมั่นเพียร อ่อนหวาน",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ผิง",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อบอุ่น สดใส",
+    "traits": [
+      "creative",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ผักบุ้ง",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สดชื่น เติบโตไว",
+    "traits": [
+      "radiant",
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ผักกาด",
+    "roman": null,
+    "gender": "female",
+    "meaning": "น่ารัก เรียบง่าย",
+    "traits": [
+      "gentle",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฝัน",
+    "roman": null,
+    "gender": "female",
+    "meaning": "จินตนาการกว้างไกล",
+    "traits": [
+      "creative",
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฝ้าย",
+    "roman": null,
+    "gender": "female",
+    "meaning": "นุ่มนวล อบอุ่น",
+    "traits": [
+      "warm",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฝน",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ชุ่มฉ่ำ เย็นสบาย",
+    "traits": [
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "พล",
+    "roman": null,
+    "gender": "male",
+    "meaning": "มีพลัง เข้มแข็ง",
+    "traits": [
+      "brave",
+      "endure"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "พีค",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "โดดเด่น สูงสุด",
+    "traits": [
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "พลอย",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อัญมณีล้ำค่า เปล่งประกาย",
+    "traits": [
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "พราว",
+    "roman": null,
+    "gender": "female",
+    "meaning": "แพรวพราว มีเสน่ห์",
+    "traits": [
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เพชร",
+    "roman": null,
+    "gender": "male",
+    "meaning": "แข็งแกร่ง ล้ำค่า",
+    "traits": [
+      "brave",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "พรีม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สง่างาม ยอดเยี่ยม",
+    "traits": [
+      "radiant",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "พีช",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สดใส น่ารัก",
+    "traits": [
+      "gentle",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "พี",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "คล่องตัว ทันสมัย",
+    "traits": [
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "พั้นช์",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สดชื่น มีชีวิตชีวา",
+    "traits": [
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "พิมพ์",
+    "roman": null,
+    "gender": "female",
+    "meaning": "เรียบร้อย มีระเบียบ",
+    "traits": [
+      "gentle",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "พาย",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "รักการเดินทาง สดใส",
+    "traits": [
+      "free",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แพม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ร่าเริง เปิดเผย",
+    "traits": [
+      "comm",
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เพียว",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "บริสุทธิ์ จริงใจ",
+    "traits": [
+      "calm",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แพท",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "คล่องแคล่ว เข้าสังคมเก่ง",
+    "traits": [
+      "comm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "พีท",
+    "roman": null,
+    "gender": "male",
+    "meaning": "มั่นคง ทันสมัย",
+    "traits": [
+      "stable",
+      "endure"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "พ้อยท์",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ตรงจุด หลักแหลม",
+    "traits": [
+      "wise",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "พิงค์",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สดใส อ่อนโยน",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "พริม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนหวาน น่ารัก",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "พุด",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ดอกไม้สีขาว บริสุทธิ์",
+    "traits": [
+      "gentle",
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "พิกุล",
+    "roman": null,
+    "gender": "female",
+    "meaning": "หอมละมุน อ่อนโยน",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แพรว",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สดใส ช่างเจรจา",
+    "traits": [
+      "comm",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แพร",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนโยน นุ่มนวล",
+    "traits": [
+      "warm",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "พริ้ง",
+    "roman": null,
+    "gender": "female",
+    "meaning": "งดงาม น่ารัก",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "พิณ",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ไพเราะ มีศิลปะ",
+    "traits": [
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แพรวา",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนช้อย สง่างาม",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "พริ้ม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ยิ้มแย้ม อ่อนหวาน",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฟ้า",
+    "roman": null,
+    "gender": "female",
+    "meaning": "กว้างใหญ่ สดใส",
+    "traits": [
+      "creative",
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฟิล์ม",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ช่างสังเกต มีเสน่ห์",
+    "traits": [
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฟลุค",
+    "roman": null,
+    "gender": "male",
+    "meaning": "โชคดี คล่องตัว",
+    "traits": [
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฟอร์ม",
+    "roman": null,
+    "gender": "male",
+    "meaning": "สง่างาม มีบุคลิกดี",
+    "traits": [
+      "gentle",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฟอร์ด",
+    "roman": null,
+    "gender": "male",
+    "meaning": "เข้มแข็ง มั่นคง",
+    "traits": [
+      "endure",
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฟีฟ่า",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สนุกสนาน มีพลัง",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฟ้าใส",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ปลอดโปร่ง มองโลกในแง่ดี",
+    "traits": [
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฟิน",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "มีความสุข อารมณ์ดี",
+    "traits": [
+      "warm",
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฟูจิ",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สูงส่ง มั่นคง",
+    "traits": [
+      "stable",
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เฟรนด์",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "เป็นมิตร เข้ากับคนง่าย",
+    "traits": [
+      "warm",
+      "comm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เฟิร์ส",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "เป็นหนึ่ง ก้าวหน้า",
+    "traits": [
+      "free",
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เฟรช",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สดชื่น กระปรี้กระเปร่า",
+    "traits": [
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฟิวส์",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "เชื่อมโยง รวดเร็ว",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฟีล",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "อารมณ์ดี มีความรู้สึกไว",
+    "traits": [
+      "wise"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฟอง",
+    "roman": null,
+    "gender": "female",
+    "meaning": "นุ่มนวล เบาสบาย",
+    "traits": [
+      "warm",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฟาง",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อบอุ่น อุดมสมบูรณ์",
+    "traits": [
+      "radiant",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เฟิร์น",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ร่มรื่น อ่อนโยน",
+    "traits": [
+      "warm",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฟีฟี่",
+    "roman": null,
+    "gender": "female",
+    "meaning": "น่ารัก สดใส",
+    "traits": [
+      "gentle",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แฟร์",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ยุติธรรม จริงใจ",
+    "traits": [
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "โฟล์ค",
+    "roman": null,
+    "gender": "male",
+    "meaning": "เรียบง่าย เป็นกันเอง",
+    "traits": [
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "โฟม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "นุ่มนวล อ่อนโยน",
+    "traits": [
+      "warm",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ภูมิ",
+    "roman": null,
+    "gender": "male",
+    "meaning": "สง่างาม มีความสามารถ",
+    "traits": [
+      "wise",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ภู",
+    "roman": null,
+    "gender": "male",
+    "meaning": "หนักแน่น ดั่งภูผา",
+    "traits": [
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ภีม",
+    "roman": null,
+    "gender": "male",
+    "meaning": "น่าเกรงขาม เข้มแข็ง",
+    "traits": [
+      "brave",
+      "endure"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ภูผา",
+    "roman": null,
+    "gender": "male",
+    "meaning": "มั่นคง สูงสง่า",
+    "traits": [
+      "stable",
+      "endure"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "มาย",
+    "roman": null,
+    "gender": "female",
+    "meaning": "เป็นที่รัก มีเสน่ห์",
+    "traits": [
+      "kind",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "มิว",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สดใส น่ารัก",
+    "traits": [
+      "gentle",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แม็กซ์",
+    "roman": null,
+    "gender": "male",
+    "meaning": "เต็มที่ ยิ่งใหญ่",
+    "traits": [
+      "leader",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "มิกซ์",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ผสมผสาน ปรับตัวเก่ง",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "มีน",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "มีเอกลักษณ์ โดดเด่น",
+    "traits": [
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "มิ้นท์",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สดชื่น มีชีวิตชีวา",
+    "traits": [
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "มาร์ค",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ชัดเจน เป็นผู้นำ",
+    "traits": [
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "มาร์ช",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ก้าวเดินไปข้างหน้า",
+    "traits": [
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "มุก",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อัญมณีล้ำค่า งดงาม",
+    "traits": [
+      "radiant",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "มายด์",
+    "roman": null,
+    "gender": "female",
+    "meaning": "จิตใจดี อ่อนโยน",
+    "traits": [
+      "warm",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ไมค์",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ช่างพูด กล้าแสดงออก",
+    "traits": [
+      "brave",
+      "comm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "โม",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ร่าเริง รักอิสระ",
+    "traits": [
+      "warm",
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ม่อน",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "หนักแน่น มั่นคง",
+    "traits": [
+      "stable",
+      "endure"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เมฆ",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ปลอดโปร่ง กว้างไกล",
+    "traits": [
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แมน",
+    "roman": null,
+    "gender": "male",
+    "meaning": "จริงใจ พึ่งพาได้",
+    "traits": [
+      "kind",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "มิกกี้",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ร่าเริง สนุกสนาน",
+    "traits": [
+      "calm",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "มินนี่",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ตัวเล็กน่ารัก คล่องแคล่ว",
+    "traits": [
+      "gentle",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "มิ้ว",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนหวาน สดใส",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "มิลค์",
+    "roman": null,
+    "gender": "female",
+    "meaning": "บริสุทธิ์ ละมุน",
+    "traits": [
+      "gentle",
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "มิวสิค",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "มีสุนทรียภาพ อารมณ์ดี",
+    "traits": [
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "โมบาย",
+    "roman": null,
+    "gender": "female",
+    "meaning": "คล่องตัว ทันสมัย",
+    "traits": [
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "มะนาว",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สดชื่น จี๊ดจ๊าด",
+    "traits": [
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "มะขาม",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "แข็งแรง ไทยแท้",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "มะปราง",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนหวาน น่ารัก",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "มะยม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "เป็นที่นิยมชมชอบ",
+    "traits": [
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เมษา",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สดใส อบอุ่น",
+    "traits": [
+      "creative",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "โมจิ",
+    "roman": null,
+    "gender": "female",
+    "meaning": "นุ่มนวล น่าเอ็นดู",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เมย์",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนโยน สดใส",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ยิ้ม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ร่าเริง เป็นมิตร",
+    "traits": [
+      "warm",
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ยิม",
+    "roman": null,
+    "gender": "male",
+    "meaning": "แข็งแรง คล่องตัว",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ยีนส์",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ทันสมัย มีสไตล์",
+    "traits": [
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ยู",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "เปิดกว้าง เป็นกันเอง",
+    "traits": [
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ยอด",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ยอดเยี่ยม เป็นเลิศ",
+    "traits": [
+      "radiant",
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ยูโร",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ทันสมัย มีคุณค่า",
+    "traits": [
+      "stable",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ยูริ",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สดใส น่ารัก",
+    "traits": [
+      "gentle",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ยาหยี",
+    "roman": null,
+    "gender": "female",
+    "meaning": "เป็นที่รัก น่าเอ็นดู",
+    "traits": [
+      "kind",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ริน",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนโยน ราบรื่น",
+    "traits": [
+      "warm",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "รุ้ง",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สดใส มีสีสัน",
+    "traits": [
+      "creative",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "รัน",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ก้าวหน้า คล่องแคล่ว",
+    "traits": [
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "รัก",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "เมตตา อบอุ่น",
+    "traits": [
+      "warm",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "โรส",
+    "roman": null,
+    "gender": "female",
+    "meaning": "กุหลาบ งดงามมีเสน่ห์",
+    "traits": [
+      "gentle",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เรย์",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "แสงสว่าง โดดเด่น",
+    "traits": [
+      "radiant",
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ริว",
+    "roman": null,
+    "gender": "male",
+    "meaning": "พลิ้วไหว คล่องตัว",
+    "traits": [
+      "brave",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เรน",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สดชื่น เย็นสบาย",
+    "traits": [
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ร็อก",
+    "roman": null,
+    "gender": "male",
+    "meaning": "หนักแน่น มีเอกลักษณ์",
+    "traits": [
+      "stable",
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ร่ม",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ร่มเย็น ปกป้องดูแล",
+    "traits": [
+      "warm",
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ริต้า",
+    "roman": null,
+    "gender": "female",
+    "meaning": "งดงาม มีเสน่ห์",
+    "traits": [
+      "gentle",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ลม",
+    "roman": null,
+    "gender": "male",
+    "meaning": "อิสระ เย็นสบาย",
+    "traits": [
+      "calm",
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ลิน",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนโยน น่ารัก",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ลี",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "คล่องแคล่ว ปราดเปรียว",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ลีโอ",
+    "roman": null,
+    "gender": "male",
+    "meaning": "กล้าหาญ สง่างาม",
+    "traits": [
+      "brave",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ลูกเกด",
+    "roman": null,
+    "gender": "female",
+    "meaning": "หวานละมุน น่ารัก",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ลูกปลา",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ร่าเริง คล่องตัว",
+    "traits": [
+      "calm",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ไลท์",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "แสงสว่าง สดใส",
+    "traits": [
+      "radiant",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เลิฟ",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ความรัก เป็นที่รัก",
+    "traits": [
+      "kind",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ลุค",
+    "roman": null,
+    "gender": "male",
+    "meaning": "มีบุคลิกดี ทันสมัย",
+    "traits": [
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ละมุน",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนโยน นุ่มนวล",
+    "traits": [
+      "warm",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ลำดวน",
+    "roman": null,
+    "gender": "female",
+    "meaning": "หอมหวาน อ่อนช้อย",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ลิลลี่",
+    "roman": null,
+    "gender": "female",
+    "meaning": "บริสุทธิ์ สง่างาม",
+    "traits": [
+      "gentle",
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ลิซ่า",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สดใส มีเสน่ห์",
+    "traits": [
+      "gentle",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ลูกอม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "หวานสดใส น่ารัก",
+    "traits": [
+      "gentle",
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ลูกตาล",
+    "roman": null,
+    "gender": "female",
+    "meaning": "หวานละมุน น่าเอ็นดู",
+    "traits": [
+      "gentle",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ลูกน้ำ",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สดใส มีชีวิตชีวา",
+    "traits": [
+      "creative",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "วิน",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ผู้ชนะ คล่องแคล่ว",
+    "traits": [
+      "leader",
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "วุ้น",
+    "roman": null,
+    "gender": "female",
+    "meaning": "นุ่มนวล น่ารัก",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "วี",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "กล้าหาญ ปราดเปรียว",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "วิว",
+    "roman": null,
+    "gender": "female",
+    "meaning": "วิสัยทัศน์ดี สดใส",
+    "traits": [
+      "creative",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เวฟ",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ทันสมัย มีพลัง",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ว้าว",
+    "roman": null,
+    "gender": "female",
+    "meaning": "โดดเด่น น่าประทับใจ",
+    "traits": [
+      "leader",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แวว",
+    "roman": null,
+    "gender": "female",
+    "meaning": "เฉลียวฉลาด มีประกาย",
+    "traits": [
+      "wise",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ไวท์",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สีขาว บริสุทธิ์",
+    "traits": [
+      "calm",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "วินดี้",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ร่าเริง รักอิสระ",
+    "traits": [
+      "warm",
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "วุ้นเส้น",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนโยน น่ารัก",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "วาวา",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สดใส น่าเอ็นดู",
+    "traits": [
+      "gentle",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ศศิ",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ดวงจันทร์ อ่อนโยน",
+    "traits": [
+      "warm",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "สุข",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "มีความสุข อารมณ์ดี",
+    "traits": [
+      "warm",
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ใส",
+    "roman": null,
+    "gender": "female",
+    "meaning": "บริสุทธิ์ จริงใจ",
+    "traits": [
+      "calm",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ส้ม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สดใส มีชีวิตชีวา",
+    "traits": [
+      "creative",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "สอง",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "สมดุล กลมเกลียว",
+    "traits": [
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "สิงห์",
+    "roman": null,
+    "gender": "male",
+    "meaning": "กล้าหาญ น่าเกรงขาม",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เสือ",
+    "roman": null,
+    "gender": "male",
+    "meaning": "เข้มแข็ง คล่องแคล่ว",
+    "traits": [
+      "brave",
+      "endure"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "สตางค์",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "มั่งคั่ง มีโชคลาภ",
+    "traits": [
+      "radiant",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "สายป่าน",
+    "roman": null,
+    "gender": "female",
+    "meaning": "เชื่อมโยง อ่อนโยน",
+    "traits": [
+      "warm",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "สายไหม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "นุ่มนวล หวานละมุน",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "สกาย",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ท้องฟ้า ปลอดโปร่ง",
+    "traits": [
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "สโนว์",
+    "roman": null,
+    "gender": "female",
+    "meaning": "หิมะ บริสุทธิ์",
+    "traits": [
+      "calm",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "สปาย",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ช่างสังเกต คล่องตัว",
+    "traits": [
+      "brave",
+      "wise"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "สตาร์",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ดวงดาว โดดเด่น",
+    "traits": [
+      "leader",
+      "free"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "หยก",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อัญมณีล้ำค่า ร่มเย็น",
+    "traits": [
+      "calm",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "หมี",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "อบอุ่น น่ารัก",
+    "traits": [
+      "warm",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "หนึ่ง",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "เป็นเลิศ โดดเด่น",
+    "traits": [
+      "leader",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "หนุ่ม",
+    "roman": null,
+    "gender": "male",
+    "meaning": "แข็งแรง กระฉับกระเฉง",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ไหม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนโยน ประณีต",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แหวน",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ล้ำค่า มั่นคง",
+    "traits": [
+      "stable",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "หอม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "มีเสน่ห์ น่าชื่นชม",
+    "traits": [
+      "warm",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "หวาน",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนหวาน น่ารัก",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "หิน",
+    "roman": null,
+    "gender": "male",
+    "meaning": "หนักแน่น มั่นคง",
+    "traits": [
+      "stable",
+      "endure"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เหนือ",
+    "roman": null,
+    "gender": "male",
+    "meaning": "สูงส่ง เป็นผู้นำ",
+    "traits": [
+      "leader",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "หมื่น",
+    "roman": null,
+    "gender": "male",
+    "meaning": "อุดมสมบูรณ์ มั่นคง",
+    "traits": [
+      "stable",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "หลิง",
+    "roman": null,
+    "gender": "female",
+    "meaning": "คล่องแคล่ว เฉลียวฉลาด",
+    "traits": [
+      "wise"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เหมียว",
+    "roman": null,
+    "gender": "female",
+    "meaning": "น่ารัก คล่องตัว",
+    "traits": [
+      "gentle",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "หมู",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "อุดมสมบูรณ์ อารมณ์ดี",
+    "traits": [
+      "radiant",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เอก",
+    "roman": null,
+    "gender": "male",
+    "meaning": "เป็นหนึ่ง โดดเด่น",
+    "traits": [
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เอ",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ยอดเยี่ยม เป็นผู้นำ",
+    "traits": [
+      "radiant",
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เอซ",
+    "roman": null,
+    "gender": "male",
+    "meaning": "เก่งกาจ เป็นเลิศ",
+    "traits": [
+      "leader",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "อาร์ม",
+    "roman": null,
+    "gender": "male",
+    "meaning": "เข้มแข็ง ปกป้องดูแล",
+    "traits": [
+      "brave",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เอ็ม",
+    "roman": null,
+    "gender": "male",
+    "meaning": "มุ่งมั่น คล่องตัว",
+    "traits": [
+      "endure",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เอส",
+    "roman": null,
+    "gender": "male",
+    "meaning": "โดดเด่น ทันสมัย",
+    "traits": [
+      "leader"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ออโต้",
+    "roman": null,
+    "gender": "male",
+    "meaning": "คล่องแคล่ว ว่องไว",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "อาร์ท",
+    "roman": null,
+    "gender": "male",
+    "meaning": "มีศิลปะ สร้างสรรค์",
+    "traits": [
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "อิง",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อบอุ่น พึ่งพาได้",
+    "traits": [
+      "warm",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "อิน",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "ทันสมัย เข้าถึงง่าย",
+    "traits": [
+      "creative"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ออย",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สดใส ร่าเริง",
+    "traits": [
+      "calm",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "อั้ม",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "มีเสน่ห์ น่ารัก",
+    "traits": [
+      "gentle",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "อั้น",
+    "roman": null,
+    "gender": "male",
+    "meaning": "อารมณ์ดี เป็นกันเอง",
+    "traits": [
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "อ๊อฟ",
+    "roman": null,
+    "gender": "male",
+    "meaning": "กระฉับกระเฉง คล่องตัว",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แอน",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนหวาน สดใส",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "อุ้ม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อบอุ่น โอบอ้อมอารี",
+    "traits": [
+      "warm",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แอม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ร่าเริง มีชีวิตชีวา",
+    "traits": [
+      "calm",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "อ้อย",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนหวาน จริงใจ",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "อ้อน",
+    "roman": null,
+    "gender": "female",
+    "meaning": "น่ารัก น่าเอ็นดู",
+    "traits": [
+      "gentle",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "อ้อม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อบอุ่น โอบอ้อมอารี",
+    "traits": [
+      "warm",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "อุ่น",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "อบอุ่น สบายใจ",
+    "traits": [
+      "calm",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "อิ่ม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อิ่มเอม สมบูรณ์",
+    "traits": [
+      "stable",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เอม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "มีความสุข อ่อนโยน",
+    "traits": [
+      "warm",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "อลิซ",
+    "roman": null,
+    "gender": "female",
+    "meaning": "สง่างาม น่ารัก",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ไอซ์",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "เย็นสบาย สดชื่น",
+    "traits": [
+      "calm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "โอ๋",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ใจดี ช่างเอาใจใส่",
+    "traits": [
+      "kind",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "แอ้ม",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ยิ้มแย้ม น่ารัก",
+    "traits": [
+      "gentle",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฮ่องเต้",
+    "roman": null,
+    "gender": "male",
+    "meaning": "ยิ่งใหญ่ มีบารมี",
+    "traits": [
+      "leader",
+      "radiant"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฮัก",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "เป็นที่รัก ผูกพัน",
+    "traits": [
+      "warm",
+      "kind"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฮีโร่",
+    "roman": null,
+    "gender": "male",
+    "meaning": "กล้าหาญ ช่วยเหลือผู้อื่น",
+    "traits": [
+      "brave"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฮันนี่",
+    "roman": null,
+    "gender": "female",
+    "meaning": "อ่อนหวาน น่ารัก",
+    "traits": [
+      "gentle",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฮานะ",
+    "roman": null,
+    "gender": "female",
+    "meaning": "ดอกไม้ สดใส",
+    "traits": [
+      "creative",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฮารุ",
+    "roman": null,
+    "gender": "unisex",
+    "meaning": "อบอุ่น สดชื่น",
+    "traits": [
+      "calm",
+      "warm"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "ฮิวโก้",
+    "roman": null,
+    "gender": "male",
+    "meaning": "เฉลียวฉลาด มีเสน่ห์",
+    "traits": [
+      "wise",
+      "gentle"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  },
+  {
+    "name": "เฮง",
+    "roman": null,
+    "gender": "male",
+    "meaning": "โชคดี มั่งคั่ง",
+    "traits": [
+      "radiant",
+      "stable"
+    ],
+    "style": null,
+    "origin": null,
+    "source": "nicknames_cleaned_filled_xlsx",
+    "source_url": null,
+    "gender_source": "stated",
+    "trait_source": "derived"
+  }
+]

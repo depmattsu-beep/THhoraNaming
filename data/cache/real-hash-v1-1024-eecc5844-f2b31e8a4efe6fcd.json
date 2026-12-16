@@ -1,0 +1,8 @@
+{
+  "signature": "hash-v1-1024",
+  "provider": "hash",
+  "model": "local-hash-embedding",
+  "count": 2836,
+  "dim": 1024,
+  "text_hash": "f2b31e8a4efe6fcd258c00a4edda5de6c202e777"
+}

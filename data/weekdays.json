@@ -1,0 +1,165 @@
+[
+  {
+    "id": "sunday",
+    "name_th": "วันอาทิตย์",
+    "name_en": "Sunday",
+    "short_th": "อาทิตย์",
+    "order": 0,
+    "galkini": {
+      "letters": [
+        "ศ",
+        "ษ",
+        "ส",
+        "ห",
+        "ฬ",
+        "ฮ"
+      ],
+      "include_vowels": false,
+      "extra": [],
+      "note": "อักษรกาลกิณีของคนเกิดวันอาทิตย์ตามหลักภูมิทักษา"
+    }
+  },
+  {
+    "id": "monday",
+    "name_th": "วันจันทร์",
+    "name_en": "Monday",
+    "short_th": "จันทร์",
+    "order": 1,
+    "galkini": {
+      "letters": [
+        "อ"
+      ],
+      "include_vowels": true,
+      "extra": [
+        "ฤ",
+        "ฤๅ",
+        "ฦ",
+        "ฦๅ"
+      ],
+      "note": "คนเกิดวันจันทร์ถือว่าอักษร อ และสระทั้งหมดเป็นกาลกิณี จึงต้องเลือกชื่อที่หลีกเลี่ยงสระ"
+    }
+  },
+  {
+    "id": "tuesday",
+    "name_th": "วันอังคาร",
+    "name_en": "Tuesday",
+    "short_th": "อังคาร",
+    "order": 2,
+    "galkini": {
+      "letters": [
+        "ก",
+        "ข",
+        "ฃ",
+        "ค",
+        "ฅ",
+        "ฆ",
+        "ง"
+      ],
+      "include_vowels": false,
+      "extra": [],
+      "note": "อักษรกาลกิณีของคนเกิดวันอังคารตามหลักภูมิทักษา"
+    }
+  },
+  {
+    "id": "wednesday",
+    "name_th": "วันพุธ (กลางวัน)",
+    "name_en": "Wednesday (Day)",
+    "short_th": "พุธกลางวัน",
+    "order": 3,
+    "galkini": {
+      "letters": [
+        "จ",
+        "ฉ",
+        "ช",
+        "ซ",
+        "ฌ",
+        "ญ"
+      ],
+      "include_vowels": false,
+      "extra": [],
+      "note": "อักษรกาลกิณีของคนเกิดวันพุธกลางวันตามหลักภูมิทักษา"
+    }
+  },
+  {
+    "id": "wednesday_night",
+    "name_th": "วันพุธ (กลางคืน / ราหู)",
+    "name_en": "Wednesday (Night / Rahu)",
+    "short_th": "พุธกลางคืน",
+    "order": 4,
+    "parent_id": "wednesday",
+    "galkini": {
+      "letters": [
+        "บ",
+        "ป",
+        "ผ",
+        "ฝ",
+        "พ",
+        "ฟ",
+        "ภ",
+        "ม"
+      ],
+      "include_vowels": false,
+      "extra": [],
+      "note": "อักษรกาลกิณีของคนเกิดวันพุธกลางคืน (ราหู) ตามหลักภูมิทักษา"
+    }
+  },
+  {
+    "id": "thursday",
+    "name_th": "วันพฤหัสบดี",
+    "name_en": "Thursday",
+    "short_th": "พฤหัสบดี",
+    "order": 5,
+    "galkini": {
+      "letters": [
+        "ด",
+        "ต",
+        "ถ",
+        "ท",
+        "ธ",
+        "น"
+      ],
+      "include_vowels": false,
+      "extra": [],
+      "note": "อักษรกาลกิณีของคนเกิดวันพฤหัสบดีตามหลักภูมิทักษา"
+    }
+  },
+  {
+    "id": "friday",
+    "name_th": "วันศุกร์",
+    "name_en": "Friday",
+    "short_th": "ศุกร์",
+    "order": 6,
+    "galkini": {
+      "letters": [
+        "ย",
+        "ร",
+        "ล",
+        "ว",
+        "ฬ"
+      ],
+      "include_vowels": false,
+      "extra": [],
+      "note": "อักษรกาลกิณีของคนเกิดวันศุกร์ตามหลักภูมิทักษา (บางตำราไม่รวม ฬ)"
+    }
+  },
+  {
+    "id": "saturday",
+    "name_th": "วันเสาร์",
+    "name_en": "Saturday",
+    "short_th": "เสาร์",
+    "order": 7,
+    "galkini": {
+      "letters": [
+        "ฎ",
+        "ฏ",
+        "ฐ",
+        "ฑ",
+        "ฒ",
+        "ณ"
+      ],
+      "include_vowels": false,
+      "extra": [],
+      "note": "อักษรกาลกิณีของคนเกิดวันเสาร์ตามหลักภูมิทักษา"
+    }
+  }
+]
